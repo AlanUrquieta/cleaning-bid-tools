@@ -1,0 +1,11 @@
+import {estimate} from '../public/estimate.mjs';
+import assert from 'node:assert/strict';
+const base={area:5000,speed:2500,visits:3,labor:25,supplies:100,overhead:50,margin:20};
+const a=estimate(base);
+assert.equal(a.hours,26);assert.equal(a.cost,800);assert.equal(a.quote,1000);assert.equal(a.profit,200);assert.equal(a.annual,12000);
+assert.equal(estimate({...base,margin:0}).quote,800);
+assert.equal(estimate({...base,margin:95}).quote,16000);
+assert.equal(estimate({...base,labor:0,supplies:0,overhead:0}).quote,0);
+assert.equal(estimate({...base,overhead:50.01}).quote,1000.02);
+for(const [key,value] of [['speed',0],['area',-1],['visits',NaN],['margin',100],['labor',Infinity],['supplies','100'],['overhead',-1]]) assert.throws(()=>estimate({...base,[key]:value}),RangeError);
+console.log('All estimator assertions passed');
