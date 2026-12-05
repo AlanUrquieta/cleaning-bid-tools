@@ -1,0 +1,1 @@
+Run `node tests/estimate.test.mjs` from the repository root (Node 22 tested). December 5, 2026: 17 assertions passed locally against a copy of the committed calculation module and test suite after correcting negative zero. Browser and deployed-site tests remain pending. Free estimator only; sales disabled.
