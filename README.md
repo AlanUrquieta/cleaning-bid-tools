@@ -1,1 +1,11 @@
 # cleaning-bid-tools
+
+## Free monthly cleaning quote calculator
+
+[Open the calculator source](tools/monthly-quote-calculator.html). Save the HTML file and open it in a modern browser; no installation or account is required.
+
+Enter annual visits, crew size, elapsed minutes per visit, loaded hourly labor cost per worker, other monthly costs, and target profit margin. Include supplies, travel, payroll burden and overhead without double counting.
+
+Example: 52 visits × 2 workers × 90 minutes at $20/hour, plus $40/month in other costs, gives $300/month in costs. At a 25% margin, the minimum quote is $400/month before tax. Margin is profit divided by revenue, not markup on cost.
+
+The calculator is an estimate, not a market-rate recommendation. Support: cleaningbidtools@gmail.com.
