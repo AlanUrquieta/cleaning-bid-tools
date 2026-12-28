@@ -9,3 +9,7 @@ Enter annual visits, crew size, elapsed minutes per visit, loaded hourly labor c
 Example: 52 visits × 2 workers × 90 minutes at $20/hour, plus $40/month in other costs, gives $300/month in costs. At a 25% margin, the minimum quote is $400/month before tax. Margin is profit divided by revenue, not markup on cost.
 
 The calculator is an estimate, not a market-rate recommendation. Support: cleaningbidtools@gmail.com.
+
+## Free commercial cleaning walkthrough checklist
+
+[Use the walkthrough checklist](docs/free-walkthrough-checklist.md) before estimating labor and monthly costs. It covers cleanable area, fixtures, service frequency, exclusions and cost inputs, with a worked monthly quote example.
