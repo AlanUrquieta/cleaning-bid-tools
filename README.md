@@ -13,3 +13,7 @@ The calculator is an estimate, not a market-rate recommendation. Support: cleani
 ## Free commercial cleaning walkthrough checklist
 
 [Use the walkthrough checklist](docs/free-walkthrough-checklist.md) before estimating labor and monthly costs. It covers cleanable area, fixtures, service frequency, exclusions and cost inputs, with a worked monthly quote example.
+
+## Free bid margin sensitivity guide
+
+[Stress-test your cleaning quote](docs/free-margin-sensitivity.md) against 10%, 20% and 30% cost increases before submitting a fixed monthly price.
