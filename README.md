@@ -17,3 +17,7 @@ The calculator is an estimate, not a market-rate recommendation. Support: cleani
 ## Free bid margin sensitivity guide
 
 [Stress-test your cleaning quote](docs/free-margin-sensitivity.md) against 10%, 20% and 30% cost increases before submitting a fixed monthly price.
+
+## Free cleaning contract renewal price check
+
+[Calculate a renewal price](docs/free-renewal-price-check.md) that preserves your target profit margin when labor, supplies or other costs rise.
